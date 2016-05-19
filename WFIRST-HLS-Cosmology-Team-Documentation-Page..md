@@ -6,4 +6,4 @@ This page will aim at centralizing information and documentation which might not
 
 * FSWG Wiki [http://wfirst.wikispaces.com/WL+SRD+Revisions+Signup](http://wfirst.wikispaces.com/WL+SRD+Revisions+Signup)
 
-* Current SRD Document
+* Current SRD Document 
