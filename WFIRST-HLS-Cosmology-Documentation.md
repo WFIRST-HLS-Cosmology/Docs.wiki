@@ -4,4 +4,4 @@ This page centralizes information sources which might not live easily within the
 
 * Official project page <http://wfirst.gsfc.nasa.gov>
 
-* FSWG Wiki <http://wfirst.wikispaces.com/WL+SRD+Revisions+Signup>
+* FSWG Wiki <http://wfirst.wikispaces.com/>
