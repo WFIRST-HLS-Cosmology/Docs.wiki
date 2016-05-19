@@ -1,3 +1,9 @@
-This page will aim at centralizing information and documentation that does not leave easily within the other git repository.
+This page will aim at centralizing information and documentation which might not leave easily within the other git repository.
 
-Link to the WFIRST 
+* Our team telecon note page [ https://goo.gl/HlLncG]( https://goo.gl/HlLncG)
+
+* Official project page [http://wfirst.gsfc.nasa.gov](http://wfirst.gsfc.nasa.gov) 
+
+* FSWG Wiki 
+
+* Current SRD Document
