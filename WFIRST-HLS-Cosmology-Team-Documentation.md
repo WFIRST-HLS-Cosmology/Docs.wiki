@@ -1,4 +1,4 @@
-This page centralizes information and documentation which might not live easily within the other git repository.
+This page centralizes information sources which might not live easily within the other git repository.
 
 * HLS Cosmology SIT team telecon note page <https://goo.gl/HlLncG>
 
