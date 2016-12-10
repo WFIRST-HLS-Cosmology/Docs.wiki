@@ -14,4 +14,10 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 
 ### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
 
-*
+### Photo-z simulation in conjunction with LSST (_Peter, Chris_)
+
+* Making use of tools developed for SPHEREx
+
+### Detector modeling (_Eric, Chris_)
+
+* Non-linearity modeling (_Eric_)
