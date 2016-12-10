@@ -1,9 +1,13 @@
-This pages aims at keeping track of the numerous projects within the SIT. Please add a brief summary, the name of the people involved and a status for reference. This aims at informing everyone of the work going on throughout the SIT and at avoiding miscommunication and duplication.
+This pages keeps track of the numerous on-going projects within the SIT. This aims at informing everyone of the work going on throughout the SIT and at avoiding miscommunication and duplication. Please add a brief summary, the name of the people involved and a status. 
 
+### Updating and completing the Science Requirement Document (_Chris, Yun, Olivier, all_).
+* Status: Major update delivered to project on Dec 1st 2016. Will update continuously and aim for another major update in about  work on another major update after KDP B in early FY18
 
-### Updating cosmological forecast and implementing full multi-probe analysis using CosmoLike (_Tim, Elisabeth, Chris, Yun, Olivier_)
+### Updating cosmological forecast and implementing full multi-probe analysis using CosmoLike (_Tim, Elisabeth, Chris, Yun, Hironao, Olivier_)
 
 * Reproducing fiducial forecasts
 * Performing new trade studies
 * Releasing to the public the relevant chains
 * Including new OIII densities and associated trade
+* Inclusion of modified gravity models
+* Status: on-going
