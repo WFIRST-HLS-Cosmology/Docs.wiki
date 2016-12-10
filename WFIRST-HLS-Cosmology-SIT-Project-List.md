@@ -7,9 +7,11 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 
 * Reproducing fiducial forecasts
 * Performing new trade studies
-* Releasing to the public the relevant chains
+* Releasing to the public the relevant chains and softwares
 * Including new OIII densities and associated trade
+* Investigate multi-tracer Ha - OIII
 * Inclusion of modified gravity models
+* Inclusion of neutrinos
 * **Status:** on-going
 
 ### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
