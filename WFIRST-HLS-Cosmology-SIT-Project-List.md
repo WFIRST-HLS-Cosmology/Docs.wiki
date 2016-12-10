@@ -3,6 +3,8 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Updating and completing the Science Requirement Document (_Chris, Yun, Olivier, all_).
 * **Status:** Major update delivered to project on Dec 1st 2016. Will update continuously and aim for another major update in about  work on another major update after KDP B in early FY18
 
+* On going trade studies:...
+
 ### Updating cosmological forecast and implementing full multi-probe analysis using CosmoLike (_Tim, Elisabeth, Chris, Yun, Hironao, Olivier_)
 
 * Reproducing fiducial forecasts
@@ -14,7 +16,13 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Inclusion of neutrinos
 * **Status:** on-going
 
+### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
+
+* Galacticus based mock catalog
+
 ### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
+
+* Generate images with realistic clustering to investigate requirements.
 
 ### Photo-z simulation in conjunction with LSST (_Peter, Shouby, Chris_)
 
