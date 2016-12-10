@@ -16,6 +16,8 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Inclusion of neutrinos
 * **Status:** on-going
 
+### Updating galaxy Ha and OIII densities for GRS using latest measurements (_Chris, Olivier_)
+
 ### Exposure Time Calculator (_Chris_)
 
 ### Survey Implementation (_Chris_)
