@@ -16,6 +16,8 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Inclusion of neutrinos
 * **Status:** on-going
 
+### Lensing focused image simulations (_Chris, Ami, Niall, Michael_)
+
 ### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
 
 * Galacticus based mock catalog
@@ -27,6 +29,8 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Photo-z simulation in conjunction with LSST (_Peter, Shouby, Chris_)
 
 * Making use of tools developed for SPHEREx
+
+### Cluster cosmology (_David W, Ying_)
 
 ### Detector modeling (_Eric, Chris_)
 
