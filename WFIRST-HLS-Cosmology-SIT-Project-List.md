@@ -16,6 +16,10 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Inclusion of neutrinos
 * **Status:** on-going
 
+### Exposure Time Calculator (_Chris_)
+
+### Survey Implementation (_Chris_)
+
 ### Lensing focused image simulations (_Chris, Ami, Niall, Michael_)
 
 ### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
