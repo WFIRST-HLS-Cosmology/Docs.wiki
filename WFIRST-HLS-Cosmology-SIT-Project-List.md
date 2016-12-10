@@ -17,27 +17,32 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * **Status:** on-going
 
 ### Updating galaxy Ha and OIII densities for GRS using latest measurements (_Chris, Olivier_)
+* **Status:** on-going
 
 ### Exposure Time Calculator (_Chris_)
+* **Status:** on-going
 
 ### Survey Implementation (_Chris_)
+* **Status:** on-going
 
 ### Lensing focused image simulations (_Chris, Ami, Niall, Michael_)
+* **Status:** on-going
 
 ### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
-
 * Galacticus based mock catalog
+* **Status:** on-going
 
 ### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
+* Generate images with realistic clustering to validate requirements.
+* **Status:** on-going
 
-* Generate images with realistic clustering to investigate requirements.
-
-### Photo-z simulation in conjunction with LSST (_Peter, Shouby, Chris_)
-
+### Photo-z simulations (_Peter, Shouby, Chris_)
 * Making use of tools developed for SPHEREx
+* Joint simulations with LSST
+* **Status:** on-going
 
 ### Cluster cosmology (_David W, Ying_)
 
-### Detector modeling (_Eric, Chris_)
+### Detector modeling (_Eric, Chaz, Chris_)
 
 * Non-linearity modeling (_Eric_)
