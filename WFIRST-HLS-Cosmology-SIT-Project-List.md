@@ -11,3 +11,7 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Including new OIII densities and associated trade
 * Inclusion of modified gravity models
 * Status: on-going
+
+### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
+
+*
