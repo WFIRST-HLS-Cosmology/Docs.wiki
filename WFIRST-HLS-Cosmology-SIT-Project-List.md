@@ -6,3 +6,4 @@ This pages aims at keeping track of the numerous projects within the SIT. Please
 * Reproducing fiducial forecasts
 * Performing new trade studies
 * Releasing to the public the relevant chains
+* Including new OIII densities and associated trade
