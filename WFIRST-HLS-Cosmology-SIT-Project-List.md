@@ -7,8 +7,7 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 
 ### Updating cosmological forecast and implementing full multi-probe analysis using CosmoLike (_Tim, Elisabeth, Chris, Yun, Hironao, Olivier_)
 
-* Reproducing fiducial forecasts
-* Performing new trade studies
+* Producing fiducial forecasts/Performing new trade studies
 * Releasing to the public the relevant chains and softwares
 * Including new OIII densities and associated trade
 * Investigate multi-tracer Ha - OIII
