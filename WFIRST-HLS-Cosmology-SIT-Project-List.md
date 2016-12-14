@@ -27,14 +27,6 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Lensing focused image simulations (_Chris, Ami, Niall, Michael_)
 * **Status:** on-going
 
-### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
-* Galacticus based mock catalog
-* **Status:** on-going
-
-### Galaxy clustering image simulation including realistic sky (_Yun, Alex_)
-* Generate images with realistic clustering to validate requirements.
-* **Status:** on-going
-
 ### Photo-z simulations (_Peter, Shouby, Chris_)
 * Making use of tools developed for SPHEREx
 * Joint simulations with LSST
@@ -49,4 +41,9 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Light cone simulations (_Shirley, Katrin, Alex, Andrew, ..._)
 
 * [Google doc with detailed plan](https://docs.google.com/document/d/1xAFeZfNkLJJzqHZNf64DsGluEKTSlarDzPhub8qqSRo/edit)
+* **Status:** on-going
+
+### Galaxy clustering mock catalogs (_Yun, Alex, Andrew_)
+* Galacticus based mock catalog
+* Generate images with realistic clustering to validate requirements.
 * **Status:** on-going
