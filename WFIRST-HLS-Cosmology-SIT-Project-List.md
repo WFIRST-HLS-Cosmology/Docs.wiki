@@ -46,7 +46,7 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 
 * Non-linearity modeling (_Eric_)
 
-### Light cone simulations (_Ho, Katrin, Alex, Andrew _)
+### Light cone simulations (_Shirley, Katrin, Alex, Andrew, ..._)
 
 * [Google doc with detailed plan](https://docs.google.com/document/d/1xAFeZfNkLJJzqHZNf64DsGluEKTSlarDzPhub8qqSRo/edit)
 * **Status:** on-going
