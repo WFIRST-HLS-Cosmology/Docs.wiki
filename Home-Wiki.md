@@ -1,4 +1,6 @@
-This wiki aims at hosting miscellaneous items for team use only. It can be telecon documents, notes, products, etc. Please edit as you see fit.
+***
+__This wiki aims at hosting miscellaneous items for team use only. It can be telecon documents, notes, products, etc. Please edit as you see fit.__
+***
 
 # CANDELS Catalog transformed to the LSST and WFIRST color system with LSST cut applied.
 
