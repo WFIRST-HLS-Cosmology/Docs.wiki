@@ -8,5 +8,6 @@ __This wiki aims at hosting miscellaneous items for team use only. It can be tel
 
 #### The catalog includes photometry estimates in LSST(u,g,r,i,z), WFIRST(Y,J,H,F184W) and k band as well as photometric redshifts, fwhm, and F160W from the CANDELS catalogs. 
 
+![Redshifts on WFIRST Self Organizing Map](![wfirst_som_redshift_all](https://cloud.githubusercontent.com/assets/8161054/22714446/633e106e-ed41-11e6-8247-f0ca368fa16e.png))
 
 # Simulations based on the SPHEREx model and emission line measurements from OII, OIII, Halpha, Hbeta from COSMOS (__Peter Capak, Shoubaneh Hemmati__). 
