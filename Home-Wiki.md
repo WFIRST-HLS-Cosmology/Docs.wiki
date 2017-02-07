@@ -11,5 +11,8 @@ __This wiki aims at hosting miscellaneous items for team use only. It can be tel
 See below the mapping of galaxy color-redshift relation. The Self Organizing Map (SOM) is trained using the 8 colors from LSST and WFIRST simulated photometric catalog (link above) and color-coded here by median photometric redshift at each cell on the left panel and high confidence spectroscopic redshift on the right (from CANDELS, 3D-HST and MOSDEF).   
 ![SOM colored by Redshift](https://github.com/xoubish/Plots/blob/master/wfirst_SOM_redshift_all.png)
 
-The same exercise is done to find the optimum redshift calibration in EUCLID (Masters et. al. 2015). The plot below shows only about 4% of the WFIRST+LSST SOM will not be covered by the EUCLID criteria. 
+The same exercise is done to find the optimum redshift calibration in EUCLID (Masters et al. 2015). The plots below show that while around 20% of the WFIRST lensing sample would not be covered by EUCLID criteria only about 4% of the WFIRST+LSST SOM is not covered by the EUCLID colors. 
+![](https://github.com/xoubish/Plots/blob/master/histogram_wfirst_notEuclid.png)
+![](https://github.com/xoubish/Plots/blob/master/SOM_WFIRST_EUCLID.png)
 
+## We will have simulations based on the SPHEREx model and emission line measurements for OII, OIII, Halpha, Hbeta from COSMOS.
