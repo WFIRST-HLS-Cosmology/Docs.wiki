@@ -24,7 +24,7 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Survey Implementation (_Chris_)
 * **Status:** on-going
 
-### Lensing focused image simulations (_Chris, Ami, Niall, Michael_)
+### Lensing focused image simulations (_Chris, Ami, Niall, Michael, Ying_)
 * **Status:** on-going
 
 ### Photo-z simulations (_Peter, Shouby, Chris_)
@@ -37,6 +37,7 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 ### Detector modeling (_Eric, Chaz, Chris_)
 
 * Non-linearity modeling (_Eric_)
+* Investigation of brighter-fatter effect in H4RG test data (_Chris_)
 
 ### Light cone simulations (_Shirley, Katrin, Alex, Andrew, ..._)
 
@@ -47,3 +48,6 @@ This pages keeps track of the numerous on-going projects within the SIT. This ai
 * Galacticus based mock catalog
 * Generate images with realistic clustering to validate requirements.
 * **Status:** on-going
+
+### Projects related to specific systematic errors in WFIRST
+* H&alpha; + <nowiki>[N II]</nowiki> blending systematics (_Chris, Michael, OSU students_)
