@@ -7,9 +7,10 @@ __This wiki aims at hosting miscellaneous items for team use only. It can be tel
 ## [WFIRST+LSST simulated photometry catalog based on CANDELS](https://www.dropbox.com/s/nsjnu5yerjdacue/Simulated_WFIRST%2BLSST_photometry_catalog_CANDELSbased.fits?dl=0).
 
 #### The **first** catalog (WFIRST_sim_3.8sqdeg.fits) includes photometry estimates in LSST(u,g,r,i,z) and WFIRST(Y,J,H,F184W) filter sets in AB magnitudes as well as estimate of photometric redshifts. This corresponds to 3.8 deg-sq in the sky from the combination of galaxies in the COSMOS (2 deg-sq), SXDS (0.8 deg-sq) and VVDS (1.0 deg-sq) fields with (RIZ <25 AB) with fainter (RIZ>25 AB) sources added based on CANDELS survey in five fields (GOODS-S, GOODS-N, EGS, UDS and COSMOS total of 0.2 deg-sq) boosted 19 times to match the area. Faint sources are added based on the density and colors of CANDELS galaxies on a Self Organizing Map (SOM) we generated for the CANDELS survey (plots and more details below). The final catalog contains ~2,200,000 sources where ~1,600,000 are based on CANDELS and the rest are brighter sources from the other three fields. We have not applied any cuts on magnitude in this catalog and it goes deeper compared to expected depths of LSST and WFIRST, however the photometric errors in each filter are assigned pseudorandomly based on the magnitude and expected depth in each filter. Here are the magnitude histograms, a color-color plot and magnitude error vs. magnitude plots from this catalog.
+![](https://github.com/xoubish/Plots/blob/master/magdist.png)
+![](https://github.com/xoubish/Plots/blob/master/col-col.png)
+![](https://github.com/xoubish/Plots/blob/master/mag_err.png)
 
-
-![](https://github.com/xoubish/Plots/blob/master/maghist.png)
 
 This catalog is not yet used for any major science, please direct any issues found to shemmati@ipac.caltech.edu.
 
