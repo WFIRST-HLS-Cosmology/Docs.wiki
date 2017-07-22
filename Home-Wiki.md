@@ -18,13 +18,13 @@ Here are the magnitude histograms, a color-color plot and magnitude error vs. ma
 ![](https://github.com/xoubish/Plots/blob/master/col-col.png)
 ![](https://github.com/xoubish/Plots/blob/master/magerr.png)
 
-This catalog is not yet used for any major science, please direct any issues found to shemmati@ipac.caltech.edu.
+This catalog is not yet used for any major science, please direct any issues found and/or suggestions to shemmati@ipac.caltech.edu.
+
 
 ## [WFIRST+LSST simulated photometry catalog based on CANDELS](https://www.dropbox.com/s/8m5fv5gn26ghp4i/WFIRST_CANDELSbased_sim_0.2sqdeg.fits?dl=0).
 
 ### The **second** catalog (WFIRST_CANDELSbased_sim_0.2sqdeg.fits) also includes photometry in LSST(u,g,r,i,z) and WFIRST(Y,J,H,F184W) filter sets in AB magnitudes as well as estimate of photometric redshifts, spec-zs when available and HST F160W, FWHM. The sources here are those in the five CANDELS fields (GOODS-S, GOODS-N, EGS, UDS and COSMOS) covering ~0.2 deg-sq. CANDELS photometric catalogs are published in GOODS-S, COSMOS, UDS and EGS and will be published in GOODS-N soon. In cases where the photometry in a WFIRST or LSST filter could not be measured using the neighboring filters in the CANDELS due to non detections, magnitude is set to 99.0 and limiting magnitude in the closest band is recorded as the error. A lensing cut is applied to this catalog based on (J+H) magnitudes and sizes (private communications with C. Hirata) and only sources meeting the lensing criteria are kept in this catalog with a total of ~44,000 sources. 
 
-This catalog is used in Hemmati et al. (in prep) to find the WFIRST photometric redshift calibration needs. 
+This catalog is used in Hemmati et al. (in prep) to find the WFIRST photometric redshift calibration requirements. 
 
-
-## We will have simulations based on the SPHEREx model and emission line measurements for OII, OIII, Halpha, Hbeta from COSMOS.
+### We will have simulations based on the SPHEREx model and emission line measurements for OII, OIII, Halpha, Hbeta from COSMOS.
