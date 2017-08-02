@@ -15,7 +15,7 @@ To boost the number of CANDELS galaxies to match the combined area of COSMOS, SX
 Here are the magnitude histograms, a color-color plot and magnitude error vs. magnitude plots from this catalog.
 
 ![](https://github.com/xoubish/Plots/blob/master/magdist.png)
-![](https://github.com/xoubish/Plots/blob/master/col-col.png)
+![](https://github.com/xoubish/Plots/blob/master/UGR.png)
 ![](https://github.com/xoubish/Plots/blob/master/magerr.png)
 
 This catalog is not yet used for any major science, please direct any issues found and/or suggestions to shemmati@ipac.caltech.edu. 
